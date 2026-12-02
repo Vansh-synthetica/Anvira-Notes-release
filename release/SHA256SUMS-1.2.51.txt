@@ -1,0 +1,3 @@
+ac5db85c7b456261d9df6a6bc5d364bda24335fbcb7ffa20cd10e4a7aec55a54 *Anvira-Notes-Setup-1.2.51.exe
+64b4b0ac4efc631d2a29810b9c0ff59678355ca5be91742e482c418b48d8f5b7 *Anvira-Notes-Setup-1.2.51.exe.blockmap
+12f9e35fa553a495477ff675a2092c6c5deb0a518460cd6a0a41d51f29a7713a *latest.yml
